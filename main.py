@@ -5,6 +5,8 @@ from app.config import DB_PATH, LOG_PATH
 from app.database import Database
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     logging.basicConfig(filename=LOG_PATH, level=logging.INFO,
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
