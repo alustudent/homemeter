@@ -7,6 +7,8 @@ from app.services.household_service import HouseholdService
 from tests.helpers import make_db
 
 
+import utils.transport
+import utils.session
 class AuthServiceTest(unittest.TestCase):
     def setUp(self):
         self.db = make_db()
